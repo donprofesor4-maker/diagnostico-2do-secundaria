@@ -255,7 +255,7 @@ for (var i = 0; i < PREGUNTAS.length; i++){ PREGUNTAS[i].id = i + 1; }
 var LETRAS = ["a","b","c","d"];
 
 // ====== Opciones barajadas ======
-var CORRECTAS = PREGUNTAS.map(function(p){ return p.o[0]; });
+var CORRECTAS = PREGUNTAS.map(function(p){ return p.o[LETRAS.indexOf(p.c)]; });
 
 function mezclarPreguntas(){
   for (var i = 0; i < PREGUNTAS.length; i++){
